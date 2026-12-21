@@ -45,6 +45,8 @@ A few real-world projects and tools I've built and maintained:
 | 🎨 [**Multicolor Discord Bot**](https://multicolorbot.com) | A multifunctional Discord bot deployed and hosted for active server communities. | `Node.js`, `Docker` |
 | 🔐 [**Password Generator**](https://microsoftedge.microsoft.com/addons/detail/password-generator/kjbiebfndmeecbifhhdpjeoljbbdamhe) | Lightweight Microsoft Edge browser extension for generating strong, customisable passwords — fully local. · [Source](https://github.com/richardneuvald/Password-Generator-WEB-Extension) | `React`, `TypeScript`, `Vite`, `Tailwind` |
 | 🕵️ [**Password Checker**](https://microsoftedge.microsoft.com/addons/detail/password-checker/jemeoilhmkbpfckclmdedfhpklbjlnlm) | Browser extension that evaluates password strength in real time, fully offline. · [Source](https://github.com/richardneuvald/Password-Checker-WEB-Extension) | `JavaScript`, `Manifest V3` |
+| 🚛 [**RoadPulse – ETS2 Traffic Mod**](https://github.com/richardneuvald/ETS-Traffic-Mod) | Realistic European AI traffic overhaul for Euro Truck Simulator 2, with Python tooling to generate and validate the mod. | `Python`, `SII` |
+| 🎬 [**Movies API**](https://github.com/richardneuvald/movies-api-dotnet) | Full-stack movie catalogue: Blazor WebAssembly client + ASP.NET Core Web API with Identity auth. | `.NET 9`, `Blazor`, `EF Core` |
 | 🐧 [**LinuxSystemUpdater**](https://github.com/richardneuvald/LinuxSystemUpdater) | CLI automation script to streamline package updates and maintenance across Linux environments. | `Python`, `Bash` |
 
 
