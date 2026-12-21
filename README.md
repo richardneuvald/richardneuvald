@@ -11,6 +11,7 @@
 <br/>
 
 [![Website](https://img.shields.io/badge/Website-richardneuvald.com-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://richardneuvald.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neuvald-rich%C3%A1rd-58a543385/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/richardneuvald)
 [![Instagram](https://img.shields.io/badge/Instagram-Portfolio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/richardneuvald/)
 
@@ -31,7 +32,7 @@ Instead of just writing theoretical code, I love building things that actually g
 - 🔌 **Hardware & IoT:** Building automated microcontroller systems (ESP32, Raspberry Pi) with sensors, relays, and smart home integrations.
 - 🎓 **Mentoring:** Teaching native JavaScript, DOM manipulation, and Node.js/Express fundamentals.
 
-> 💼 **Open to:** junior / mid .NET & full-stack roles, freelance work and open-source collaboration — reach me via [richardneuvald.com](https://richardneuvald.com/).
+> 💼 **Open to:** junior / mid .NET & full-stack roles, freelance work and open-source collaboration — reach me on [LinkedIn](https://www.linkedin.com/in/neuvald-rich%C3%A1rd-58a543385/) or via [richardneuvald.com](https://richardneuvald.com/).
 
 ---
 
@@ -105,6 +106,7 @@ Always open to discussing backend architecture, self-hosting setups, or interest
 <div align="center">
 
 [![Website](https://img.shields.io/badge/Portfolio-richardneuvald.com-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://richardneuvald.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Neuvald_Richárd-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neuvald-rich%C3%A1rd-58a543385/)
 [![Instagram](https://img.shields.io/badge/Instagram-Portfolio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/richardneuvald/)
 [![Instagram](https://img.shields.io/badge/Instagram-Personal-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/richard.neuvald/)
 [![Revolut](https://img.shields.io/badge/Support_Me-Revolut-0075EB?style=for-the-badge&logo=revolut&logoColor=white)](https://revolut.me/richardneuvald)
