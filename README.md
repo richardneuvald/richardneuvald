@@ -1,7 +1,7 @@
 <!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:6366f1&height=140&section=header&text=Richard%20Neuvald&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=.NET%20%26%20Full-Stack%20Developer%20%C2%B7%20Self-Hosting%20%26%20IoT&descSize=16&descAlignY=62" width="100%" alt="Richard Neuvald" />
+<img src="assets/header.svg" width="100%" alt="Richard Neuvald" />
 
 <a href="https://richardneuvald.com/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=70A5FD&center=true&vCenter=true&width=620&lines=C%23+%2F+.NET+backends+and+REST+APIs;Full-stack+web+apps+with+React+%26+TypeScript;ESP32+%2B+Google+Home+smart+devices;Self-hosted+infra+with+Docker+%26+Linux" alt="What I build" />
@@ -96,6 +96,6 @@ Happy to talk about backend architecture, self-hosting setups or IoT projects.
 [![Instagram](https://img.shields.io/badge/Instagram-Portfolio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/richardneuvald/)
 [![Revolut](https://img.shields.io/badge/Support_Me-Revolut-0075EB?style=for-the-badge&logo=revolut&logoColor=white)](https://revolut.me/richardneuvald)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:1a1b27&height=90&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
 
 </div>
