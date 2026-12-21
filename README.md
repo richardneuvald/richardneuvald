@@ -34,6 +34,7 @@ I'm a **.NET software developer** and Computer Science student at the **Universi
 
 <div align="center">
 
+<a href="https://github.com/richardneuvald/MulticolorBot"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=MulticolorBot&theme=tokyonight&hide_border=true" alt="MulticolorBot" /></a>
 <a href="https://github.com/richardneuvald/TerraFlow"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=TerraFlow&theme=tokyonight&hide_border=true" alt="TerraFlow" /></a>
 <a href="https://github.com/richardneuvald/ETS-Traffic-Mod"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=ETS-Traffic-Mod&theme=tokyonight&hide_border=true" alt="RoadPulse – ETS2 Traffic Mod" /></a>
 <a href="https://github.com/richardneuvald/Password-Generator-WEB-Extension"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=Password-Generator-WEB-Extension&theme=tokyonight&hide_border=true" alt="Password Generator" /></a>
@@ -45,7 +46,6 @@ I'm a **.NET software developer** and Computer Science student at the **Universi
 
 | Project | What it is | Stack |
 |:---|:---|:---|
-| 🎨 [**Multicolor Discord Bot**](https://multicolorbot.com) | A multifunctional Discord bot, hosted for active server communities. | `Node.js` `Docker` |
 | 🔐 **Password Generator** · [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/password-generator/kjbiebfndmeecbifhhdpjeoljbbdamhe) · [Source](https://github.com/richardneuvald/Password-Generator-WEB-Extension) | Browser extension that generates strong, customisable passwords, fully locally. | `React` `TypeScript` `Vite` `Tailwind` |
 | 🕵️ **Password Checker** · [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/password-checker/jemeoilhmkbpfckclmdedfhpklbjlnlm) · [Source](https://github.com/richardneuvald/Password-Checker-WEB-Extension) | Rates password strength in real time, fully offline. | `JavaScript` `Manifest V3` |
 | 🐧 [**LinuxSystemUpdater**](https://github.com/richardneuvald/LinuxSystemUpdater) | CLI tool that automates package updates and maintenance on Linux. | `Python` `Bash` |
