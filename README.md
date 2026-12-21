@@ -36,8 +36,7 @@ I'm a **.NET software developer** and Computer Science student at the **Universi
 
 <a href="https://github.com/richardneuvald/TerraFlow"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=TerraFlow&theme=tokyonight&hide_border=true" alt="TerraFlow" /></a>
 <a href="https://github.com/richardneuvald/ETS-Traffic-Mod"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=ETS-Traffic-Mod&theme=tokyonight&hide_border=true" alt="RoadPulse – ETS2 Traffic Mod" /></a>
-<a href="https://github.com/richardneuvald/Password-Generator-WEB-Extension"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=Password-Generator-WEB-Extension&theme=tokyonight&hide_border=true" alt="Password Generator" /></a>
-<a href="https://github.com/richardneuvald/Password-Checker-WEB-Extension"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=Password-Checker-WEB-Extension&theme=tokyonight&hide_border=true" alt="Password Checker" /></a>
+<a href="https://github.com/richardneuvald/password-toolkit"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=password-toolkit&theme=tokyonight&hide_border=true" alt="Password Toolkit" /></a>
 
 </div>
 
