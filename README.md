@@ -1,21 +1,17 @@
 <!-- ================= HEADER ================= -->
-
 <div align="center">
 
-# Hi, I'm Richard Neuvald 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:6366f1&height=140&section=header&text=Richard%20Neuvald&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=.NET%20%26%20Full-Stack%20Developer%20%C2%B7%20Self-Hosting%20%26%20IoT&descSize=16&descAlignY=62" width="100%" alt="Richard Neuvald" />
 
-**Full-Stack & .NET Developer | CS Student | Self-Hosting & IoT Enthusiast**
-
-*Turning complex backend logic, hardware integrations, and automation ideas into working systems.*
+<a href="https://richardneuvald.com/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=70A5FD&center=true&vCenter=true&width=620&lines=C%23+%2F+.NET+backends+and+REST+APIs;Full-stack+web+apps+with+React+%26+TypeScript;ESP32+%2B+Google+Home+smart+devices;Self-hosted+infra+with+Docker+%26+Linux" alt="What I build" />
+</a>
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-richardneuvald.com-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://richardneuvald.com/)
+[![Website](https://img.shields.io/badge/Website-richardneuvald.com-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://richardneuvald.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neuvald-rich%C3%A1rd-58a543385/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/richardneuvald)
-[![Instagram](https://img.shields.io/badge/Instagram-Portfolio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/richardneuvald/)
-
-![Profile Views](https://komarev.com/ghpvc/?username=richardneuvald&color=6366f1&style=flat-square&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/richardneuvald?label=Follow&style=for-the-badge&logo=github&color=181717)](https://github.com/richardneuvald?tab=followers)
 
 </div>
 
@@ -23,81 +19,67 @@
 
 ## 🧑‍💻 About Me
 
-I'm a 23-year-old Computer Science student at the **University of Pannonia** (Veszprém, Hungary) and a working **.NET software developer**.
+I'm a **.NET software developer** and Computer Science student at the **University of Pannonia** (Veszprém, Hungary). I like building things that actually get used: C# backends, self-hosted Linux infrastructure, and ESP32 hardware that talks to the cloud.
 
-Instead of just writing theoretical code, I love building things that actually get used—whether that's scalable C# backend architectures, automated Linux server infrastructures, or custom ESP32 hardware setups. When I'm not coding or studying, I mentor high school students for their advanced IT graduation exams in web development.
+- 🏗️ **Backend & web:** C# / .NET APIs, Blazor, React + TypeScript front ends
+- 🐳 **Infrastructure:** Docker, Nginx and Linux servers, self-hosted on a Raspberry Pi and cloud VMs
+- 🔌 **IoT:** ESP32 firmware, MQTT, sensors and relays, Google Home integration
+- 🎓 **Mentoring:** I prepare high school students for their advanced IT graduation exam (JavaScript, DOM, Node.js / Express)
 
-- 🏗️ **Day-to-day:** Designing C# / .NET backends, REST APIs, and full-stack web apps.
-- 🐳 **Infrastructure:** Self-hosting services with Docker, Nginx, and cloud VMs.
-- 🔌 **Hardware & IoT:** Building automated microcontroller systems (ESP32, Raspberry Pi) with sensors, relays, and smart home integrations.
-- 🎓 **Mentoring:** Teaching native JavaScript, DOM manipulation, and Node.js/Express fundamentals.
-
-> 💼 **Open to:** junior / mid .NET & full-stack roles, freelance work and open-source collaboration — reach me on [LinkedIn](https://www.linkedin.com/in/neuvald-rich%C3%A1rd-58a543385/) or via [richardneuvald.com](https://richardneuvald.com/).
+> 💼 **Open to** junior / mid .NET and full-stack roles, freelance projects and open-source collaboration. Reach me on [LinkedIn](https://www.linkedin.com/in/neuvald-rich%C3%A1rd-58a543385/).
 
 ---
 
 ## 🚀 Featured Projects
 
-A few real-world projects and tools I've built and maintained:
+<div align="center">
 
-| Project | Description | Stack |
+<a href="https://github.com/richardneuvald/TerraFlow"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=TerraFlow&theme=tokyonight&hide_border=true" alt="TerraFlow" /></a>
+<a href="https://github.com/richardneuvald/ETS-Traffic-Mod"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=ETS-Traffic-Mod&theme=tokyonight&hide_border=true" alt="RoadPulse – ETS2 Traffic Mod" /></a>
+<a href="https://github.com/richardneuvald/CryptoTradingSimulator"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=CryptoTradingSimulator&theme=tokyonight&hide_border=true" alt="Crypto Trading Simulator" /></a>
+<a href="https://github.com/richardneuvald/movies-api-dotnet"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=richardneuvald&repo=movies-api-dotnet&theme=tokyonight&hide_border=true" alt="Movies API" /></a>
+
+</div>
+
+### 📦 Shipped to real users
+
+| Project | What it is | Stack |
 |:---|:---|:---|
-| 🎨 [**Multicolor Discord Bot**](https://multicolorbot.com) | A multifunctional Discord bot deployed and hosted for active server communities. | `Node.js`, `Docker` |
-| 🔐 [**Password Generator**](https://microsoftedge.microsoft.com/addons/detail/password-generator/kjbiebfndmeecbifhhdpjeoljbbdamhe) | Lightweight Microsoft Edge browser extension for generating strong, customisable passwords — fully local. · [Source](https://github.com/richardneuvald/Password-Generator-WEB-Extension) | `React`, `TypeScript`, `Vite`, `Tailwind` |
-| 🕵️ [**Password Checker**](https://microsoftedge.microsoft.com/addons/detail/password-checker/jemeoilhmkbpfckclmdedfhpklbjlnlm) | Browser extension that evaluates password strength in real time, fully offline. · [Source](https://github.com/richardneuvald/Password-Checker-WEB-Extension) | `JavaScript`, `Manifest V3` |
-| 🌱 [**TerraFlow**](https://github.com/richardneuvald/TerraFlow) | Google Home–integrated smart plant watering system with ESP32 firmware, MQTT and real-time two-way sync. | `ESP32`, `TypeScript`, `MQTT`, `Docker` |
-| 📈 [**Crypto Trading Simulator**](https://github.com/richardneuvald/CryptoTradingSimulator) | REST API for simulated crypto trading with live background price updates and portfolio tracking. | `.NET 9`, `EF Core`, `SQL Server` |
-| 🚛 [**RoadPulse – ETS2 Traffic Mod**](https://github.com/richardneuvald/ETS-Traffic-Mod) | Realistic European AI traffic overhaul for Euro Truck Simulator 2, with Python tooling to generate and validate the mod. | `Python`, `SII` |
-| 🎬 [**Movies API**](https://github.com/richardneuvald/movies-api-dotnet) | Full-stack movie catalogue: Blazor WebAssembly client + ASP.NET Core Web API with Identity auth. | `.NET 9`, `Blazor`, `EF Core` |
-| 🐧 [**LinuxSystemUpdater**](https://github.com/richardneuvald/LinuxSystemUpdater) | CLI automation script to streamline package updates and maintenance across Linux environments. | `Python`, `Bash` |
-
+| 🎨 [**Multicolor Discord Bot**](https://multicolorbot.com) | A multifunctional Discord bot, hosted for active server communities. | `Node.js` `Docker` |
+| 🔐 **Password Generator** · [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/password-generator/kjbiebfndmeecbifhhdpjeoljbbdamhe) · [Source](https://github.com/richardneuvald/Password-Generator-WEB-Extension) | Browser extension that generates strong, customisable passwords, fully locally. | `React` `TypeScript` `Vite` `Tailwind` |
+| 🕵️ **Password Checker** · [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/password-checker/jemeoilhmkbpfckclmdedfhpklbjlnlm) · [Source](https://github.com/richardneuvald/Password-Checker-WEB-Extension) | Rates password strength in real time, fully offline. | `JavaScript` `Manifest V3` |
+| 🐧 [**LinuxSystemUpdater**](https://github.com/richardneuvald/LinuxSystemUpdater) | CLI tool that automates package updates and maintenance on Linux. | `Python` `Bash` |
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,ts,js,python,cpp,dart,bash&theme=dark" alt="Languages" />
-</p>
-
-**Frameworks & Libraries**
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,react,flutter,express,vite&theme=dark" alt="Frameworks" />
-</p>
-
-**Databases, Cloud & DevOps**
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,linux,nginx,rabbitmq&theme=dark" alt="Infrastructure" />
-</p>
-
-**Tools & Hardware**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,raspberrypi,arduino&theme=dark" alt="Tools" />
-</p>
-
----
-
-## 📊 GitHub Analytics
-
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=richardneuvald&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=richardneuvald&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=cs,ts,js,python,cpp,dart,bash&theme=dark" alt="C#, TypeScript, JavaScript, Python, C++, Dart, Bash" />
 
-<br/>
+**Frameworks & Libraries**<br/>
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,react,express,vite,tailwind,flutter&theme=dark" alt=".NET, Node.js, React, Express, Vite, Tailwind CSS, Flutter" />
 
-<img width="65%" src="https://nirzak-streak-stats.vercel.app/?user=richardneuvald&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+**Databases, DevOps & Hardware**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,nginx,linux,rabbitmq,raspberrypi,arduino&theme=dark" alt="MySQL, MongoDB, Docker, Nginx, Linux, RabbitMQ, Raspberry Pi, Arduino" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Git, GitHub, VS Code, Postman" />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 📊 GitHub Stats
 
 <div align="center">
 
-[![Richard's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=richardneuvald&theme=tokyo-night&hide_border=true)](https://github.com/richardneuvald)
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=richardneuvald&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=richardneuvald&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<img src="https://streak-stats.demolab.com/?user=richardneuvald&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -105,14 +87,15 @@ A few real-world projects and tools I've built and maintained:
 
 ## 🌐 Let's Connect
 
-Always open to discussing backend architecture, self-hosting setups, or interesting engineering collaborations.
+Happy to talk about backend architecture, self-hosting setups or IoT projects.
 
 <div align="center">
 
 [![Website](https://img.shields.io/badge/Portfolio-richardneuvald.com-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://richardneuvald.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Neuvald_Richárd-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neuvald-rich%C3%A1rd-58a543385/)
 [![Instagram](https://img.shields.io/badge/Instagram-Portfolio-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/richardneuvald/)
-[![Instagram](https://img.shields.io/badge/Instagram-Personal-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/richard.neuvald/)
 [![Revolut](https://img.shields.io/badge/Support_Me-Revolut-0075EB?style=for-the-badge&logo=revolut&logoColor=white)](https://revolut.me/richardneuvald)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:1a1b27&height=90&section=footer" width="100%" alt="" />
 
 </div>
