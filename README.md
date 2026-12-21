@@ -31,6 +31,8 @@ Instead of just writing theoretical code, I love building things that actually g
 - 🔌 **Hardware & IoT:** Building automated microcontroller systems (ESP32, Raspberry Pi) with sensors, relays, and smart home integrations.
 - 🎓 **Mentoring:** Teaching native JavaScript, DOM manipulation, and Node.js/Express fundamentals.
 
+> 💼 **Open to:** junior / mid .NET & full-stack roles, freelance work and open-source collaboration — reach me via [richardneuvald.com](https://richardneuvald.com/).
+
 ---
 
 ## 🚀 Featured Projects
@@ -40,9 +42,9 @@ A few real-world projects and tools I've built and maintained:
 | Project | Description | Stack |
 |:---|:---|:---|
 | 🎨 [**Multicolor Discord Bot**](https://multicolorbot.com) | A multifunctional Discord bot deployed and hosted for active server communities. | `Node.js`, `Docker` |
-| 🔐 [**Password Generator**](https://microsoftedge.microsoft.com/addons/detail/password-generator/kjbiebfndmeecbifhhdpjeoljbbdamhe) | Lightweight Microsoft Edge browser extension for generating cryptographically strong passwords. | `JavaScript`, `WebExtensions API` |
-| 🕵️ [**Password Checker**](https://microsoftedge.microsoft.com/addons/detail/password-checker/jemeoilhmkbpfckclmdedfhpklbjlnlm) | Browser extension that evaluates password entropy and strength in real time. | `JavaScript`, `HTML/CSS` |
-| 🐧 [**LinuxSystemUpdater**](https://github.com/richardneuvald/LinuxSystemUpdate) | CLI automation script to streamline package updates and maintenance across Linux environments. | `Python`, `Bash` |
+| 🔐 [**Password Generator**](https://microsoftedge.microsoft.com/addons/detail/password-generator/kjbiebfndmeecbifhhdpjeoljbbdamhe) | Lightweight Microsoft Edge browser extension for generating strong, customisable passwords — fully local. · [Source](https://github.com/richardneuvald/Password-Generator-WEB-Extension) | `React`, `TypeScript`, `Vite`, `Tailwind` |
+| 🕵️ [**Password Checker**](https://microsoftedge.microsoft.com/addons/detail/password-checker/jemeoilhmkbpfckclmdedfhpklbjlnlm) | Browser extension that evaluates password strength in real time, fully offline. · [Source](https://github.com/richardneuvald/Password-Checker-WEB-Extension) | `JavaScript`, `Manifest V3` |
+| 🐧 [**LinuxSystemUpdater**](https://github.com/richardneuvald/LinuxSystemUpdater) | CLI automation script to streamline package updates and maintenance across Linux environments. | `Python`, `Bash` |
 
 
 ---
